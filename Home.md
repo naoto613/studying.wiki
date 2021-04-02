@@ -1,4 +1,3 @@
-:newrelic: HowTo動画の視聴(エンジニア全員)
 1. APM はじめの一歩
 APMの基本的な使い方
 https://newrelic.com/jp/resources/webinars/nrb-apm-ty
