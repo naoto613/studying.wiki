@@ -9,3 +9,6 @@ https://github.com/vega-corporation/vg-analytics/blob/9c2b95f7b910a4f1f57628b232
 
 https://github.com/vega-corporation/vg-analytics/blob/master/src/Javascript/OrderAssist/Containers/OrderEntryForm.js#L368-L405
 発注稟議登録のdataの受け渡し。
+
+https://github.com/vega-corporation/vg-analytics/blob/master/src/Javascript/OrderAssist/Redux/OrderRequest.js
+ここに項目
